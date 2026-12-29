@@ -17,14 +17,27 @@ android {
         versionName = "1.0"
     }
 
+    // The release key is configured outside the repository, in ~/.gradle/gradle.properties:
+    // HANDLA_STORE_FILE, HANDLA_STORE_PASSWORD, HANDLA_KEY_ALIAS, HANDLA_KEY_PASSWORD.
+    val releaseStoreFile = providers.gradleProperty("HANDLA_STORE_FILE").orNull
+    signingConfigs {
+        if (releaseStoreFile != null) {
+            create("release") {
+                storeFile = file(releaseStoreFile)
+                storePassword = providers.gradleProperty("HANDLA_STORE_PASSWORD").get()
+                keyAlias = providers.gradleProperty("HANDLA_KEY_ALIAS").get()
+                keyPassword = providers.gradleProperty("HANDLA_KEY_PASSWORD").get()
+            }
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
-            // Signed with the debug key so the release APK can be installed directly.
-            // Replace with your own signing config before publishing.
-            signingConfig = signingConfigs.getByName("debug")
+            // Without the release key (e.g. on another computer) fall back to the debug key.
+            signingConfig = signingConfigs.findByName("release") ?: signingConfigs.getByName("debug")
         }
     }
     compileOptions {
