@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A notepad with check marks, drawn inside the 66dp adaptive icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M38,30h32a4,4 0,0 1,4 4v40a4,4 0,0 1,-4 4h-32a4,4 0,0 1,-4 -4v-40a4,4 0,0 1,4 -4z" />
+    <path
+        android:strokeColor="#FF2E7D32"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M41,42l3,3l5,-6M41,54l3,3l5,-6" />
+    <path
+        android:strokeColor="#FF2E7D32"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,43h13M54,55h13M42,67h25" />
+</vector>

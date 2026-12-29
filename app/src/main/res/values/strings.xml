@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shopping List</string>
+    <string name="lists_title">Shopping lists</string>
+    <string name="new_list">New list</string>
+    <string name="list_name_hint">List name</string>
+    <string name="create">Create</string>
+    <string name="empty_lists_title">No shopping lists yet</string>
+    <string name="empty_lists_body">Create your first list to get started.</string>
+    <string name="create_first_list">Create a list</string>
+    <string name="rename">Rename</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="add">Add</string>
+    <string name="clear">Clear</string>
+    <string name="back">Back</string>
+    <string name="done">Done</string>
+    <string name="more_options">More options</string>
+    <string name="delete_list_title">Delete “%1$s”?</string>
+    <string name="delete_list_body">The list and all its items will be deleted.</string>
+    <string name="rename_list">Rename list</string>
+    <string name="progress_cd">%1$d of %2$d checked</string>
+
+    <string name="add_item">Add item</string>
+    <string name="added_item">Added %1$s</string>
+    <string name="frequent">Frequently bought</string>
+    <string name="suggestions">Suggestions</string>
+    <string name="in_list">In list</string>
+
+    <string name="sort_by_type">Sort by type</string>
+    <string name="sort_alpha">Sort alphabetically</string>
+    <string name="restore_order">Restore added order</string>
+    <string name="sort_again_restores">Tap again to restore added order</string>
+    <string name="delete_checked">Delete checked items</string>
+    <string name="delete_checked_title">Delete checked items?</string>
+    <plurals name="delete_checked_body">
+        <item quantity="one">%d checked item will be deleted.</item>
+        <item quantity="other">%d checked items will be deleted.</item>
+    </plurals>
+    <string name="checked_header">Checked (%1$d)</string>
+    <string name="expand">Expand</string>
+    <string name="collapse">Collapse</string>
+    <string name="empty_items">Your list is empty</string>
+    <string name="empty_items_body">Tap “Add item” to add something to buy.</string>
+    <string name="check_item">Check off %1$s</string>
+    <string name="uncheck_item">Uncheck %1$s</string>
+
+    <string name="edit_item">Edit item</string>
+    <string name="name">Name</string>
+    <string name="amount">Amount</string>
+    <string name="weight">Weight</string>
+    <string name="volume">Volume</string>
+    <string name="unit">Unit</string>
+    <string name="type">Type</string>
+    <string name="delete_item">Delete</string>
+
+    <string name="cat_fruit">Fruit</string>
+    <string name="cat_vegetables">Vegetables</string>
+    <string name="cat_bread">Bread</string>
+    <string name="cat_meat">Meat</string>
+    <string name="cat_fish">Fish &amp; seafood</string>
+    <string name="cat_dairy">Dairy</string>
+    <string name="cat_cheese">Cheese</string>
+    <string name="cat_eggs">Eggs</string>
+    <string name="cat_frozen">Frozen</string>
+    <string name="cat_pasta_rice">Pasta, rice &amp; grains</string>
+    <string name="cat_baking">Flour &amp; baking</string>
+    <string name="cat_canned">Canned</string>
+    <string name="cat_jars">Jars &amp; condiments</string>
+    <string name="cat_spices">Spices &amp; oils</string>
+    <string name="cat_snacks">Snacks &amp; sweets</string>
+    <string name="cat_breakfast">Cereal &amp; breakfast</string>
+    <string name="cat_drinks">Drinks</string>
+    <string name="cat_coffee_tea">Coffee &amp; tea</string>
+    <string name="cat_alcohol">Alcohol</string>
+    <string name="cat_household">Household</string>
+    <string name="cat_hygiene">Hygiene</string>
+    <string name="cat_baby">Baby</string>
+    <string name="cat_pets">Pets</string>
+    <string name="cat_pharmacy">Pharmacy</string>
+    <string name="cat_other">Other</string>
+</resources>
